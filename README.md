@@ -66,6 +66,7 @@ A list of OSINT tools that may be useful to you when conducting investigations r
 ## People 
 - [Search by Name in China CSE](https://phonebookoftheworld.com/china/#google_vignette). Phone search. Regional search is available
 - [Search for Missing Persons](http://www.110xr.com)
+- [China Hot List Archive](https://silklinedata.com/hot-search). Daily archive of the Weibo, Douyin, Zhihu, Bilibili and Kuaishou hot lists, Chinese titles with English translations. From 14 December 2026.
 
 ## Public procurement
 - [Public Procurement Portal](http://www.ccgp.gov.cn)
